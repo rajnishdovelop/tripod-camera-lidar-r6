@@ -1,0 +1,26 @@
+{
+  "revision": "R6 PLA bridge / 0.6 mm nozzle printability revision - 27 November 2026",
+  "aluminium_plate_thickness": 7.5,
+  "base_thickness": 6.0,
+  "sensor_mount_height": 6.3,
+  "lidar_datum_y_assumed": -35.0,
+  "lidar_max_height": 38.8,
+  "lowest_flange_gap": 4.0,
+  "camera_bottom_z": 60.1,
+  "shelf_top_z": 59.1,
+  "roof_thickness": 3.6,
+  "roof_slope": 0.02,
+  "nozzle_mm": 0.6,
+  "layer_height_assumed_mm": 0.3,
+  "notes": [
+    "User confirmed 0.6 mm nozzle; printer model, Z height, slicer, PLA grade and profile are unknown.",
+    "Three installed prints: full base, short PLA bridge with two side frames, and single magnetic shell.",
+    "4 mm gap is from conservative LiDAR top Z45.1 to PLA bridge underside Z49.1.",
+    "Camera and LiDAR front planes remain aligned at Y-157; native socket, door and sensor datum need measurement.",
+    "Ten magnetic pairs: eight around base and two at X+/-48/Y-105 on bridge. No positive latch.",
+    "Camera load is now carried by PLA. Metal compression stops limit clamp crushing but do not remove PLA creep/heat effects.",
+    "Main cover STL is front-opening-down, 291 mm high; optional upright STL needs less Z but substantially more supports.",
+    "No 36 mm blind tripod-head pocket in default base. Actual tripod fastening must finish at/below aluminium top, or base needs measured local relief.",
+    "Printable geometry is not proof of printer execution, field strength, fatigue life or outdoor PLA endurance."
+  ]
+}

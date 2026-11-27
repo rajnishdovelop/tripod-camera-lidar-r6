@@ -1,0 +1,122 @@
+R6 - PLA CAMERA BRIDGE / 0.6 mm NOZZLE - 27 NOVEMBER 2026
+
+Open START_HERE.html. Keep the complete folder together for local links.
+R6 supersedes the R5 metal-holder model and its review drawing.
+
+PRINT THESE THREE INSTALLED PARTS ONCE
+01_full_PLA_base_304_8mm.stl      304.8 x304.8 x18.0   flat base
+02_PLA_camera_bridge.stl         192.0 x145.0 x53.1    deck DOWN
+03_single_cover_FRONT_DOWN.stl   278.0 x112.3 x291.0   front opening DOWN
+
+04_optional_magnet_fit_coupon.stl is a fit trial, not installed.
+05_ALTERNATIVE_same_cover_UPRIGHT.stl is exactly the same cover as03,
+with278 x291 x112.3 print extents. Choose03 OR05, never print both as parts.
+All STL units are mm and supplied on print Z0. STEP uses assembly positions.
+
+PRINTABILITY RESULT
+All five supplied STL meshes are closed, consistently oriented, positive
+volume and one connected body. Planar sections at assumed0.30mm layers
+were checked without topology errors. All fit your1000x1000 XY bed with
+15mm brim allowance. Printer Z remains unknown.
+
+Every structural part is supplied as a PLA-printable shape, including the
+new camera holder. The cover and holder REQUIRE SUPPORTS. The geometry
+audit is not machine-specific slicing or a successful physical print.
+No G-code is supplied without the printer/profile and actual machine limits.
+
+The main cover needs291mm Z plus clearance; confirm at least300mm usable Z.
+If unavailable, use05 upright (allow125mm usable Z), with substantially more
+roof supports. See PRINT_PLAN.txt and data/printability_audit.json.
+
+WHAT CHANGED FOR PLA
+- Replaced the3mm metal cantilever with a10mm cross-web/island and two8mm
+  side frames/four nearby feet. The camera fixing has a short load path.
+- Narrow50mm camera island leaves access beside the71.8mm camera body.
+- Recessed the camera screw/head and bridge-magnet nuts from below; no
+  fastener is intended to project into the4mm LiDAR clearance.
+- Holder deck-down orientation reduces the downward-facing face screen
+  about74% versus feet-down. Local foot supports remain necessary.
+- Cover front-down orientation reduces the same face screen about73%
+  versus upright. This is an area metric, not support volume or print time.
+- Cover roof and main walls are3.6mm nominal for the0.6mm nozzle.
+- Removed the36mm blind base-pocket roof. Default base is flat underneath
+  except4mm-wide/0.8mm-deep drainage grooves. The real tripod fixing must
+  finish at/below aluminium top, or a measured local relief must be added.
+- Changed the camera slot from18 to16mm long, avoiding a tangent edge at
+  the screw recess that failed the first mesh export. Rechecked final mesh.
+
+MOUNTING STACK, mm; Z0 = ALUMINIUM TOP
+Full PLA base0..6; nominal aluminium thickness7.5 below0.
+LiDAR metal seats0..6.3; conservative sensor high point45.1.
+Printed bridge underside49.1 =4mm nominal above LiDAR top.
+Bridge top59.1; pad1; camera60.1..110.9.
+Cover front roof top120.3. Minimum low-roof underside62.98, giving3.88mm
+nominal clearance above the holder's59.1 top.
+Camera and LiDAR front planesY=-157; cover noseY=-153.
+
+HARDWARE / LOAD PATH
+Base:8 M5 bolts, broad washers, locking nuts;8 metal stops OD10/ID5.5/
+nominal L5.9. Match actual6mm floor and measured snug compression.
+Holder:4 M6 socket-head screws atX+/-86,Y-139/-24. Use verified head/washer
+dimensions and vertical hex-key access, not a bulky external socket wrench.
+Feet sit DIRECTLY on the base atZ6;
+foot thickness8, total base+foot14. Four plain metal stops OD10/ID6.5/
+nominal L13.9 limit combined compression to0.1mm nominal. They are NOT
+the old6.3mm proud R5 supports. Match measured stacks and avoid loose feet.
+The camera load still travels through PLA; stops do not eliminate creep.
+LiDAR:3 M5 screws from below aluminium through OD18/ID5.5/L6.3 metal seats.
+Confirm actual flat seating datum, coplanarity, handedness and thread depth.
+Camera: native1/4-20 screw, washer,1mm pad. Island slot16x6.8 atX0/Y-143;
+underside pocket diameter18/depth5 leaves5mm top ligament. Actual screw
+length = measured stack plus approved thread engagement, never guessed.
+Magnets:20 nominal20x5 countersunk rings,10 complementary polarity pairs,
+20 matched flush M4 screw/nut sets. Eight pairs around base; two bridge
+pairs moved toX+/-48,Y-105. Fixed bridge magnets sit ON TOP of the deck;
+underside M4 nut recesses leave6.4mm material above them. Nothing below49.1.
+Bolts, magnets, nuts, washers and compression stops remain METAL hardware.
+
+ASSEMBLY ORDER
+1 Confirm actual tripod head/thread/anti-rotation, plate thickness and any
+  bolt-head protrusion. Do not force a flat PLA base over a proud bolt head.
+2 Verify the real E1X three-hole datum and front position before drilling.
+3 Print coupon, calibrate holes/bridges, remove supports and inspect parts.
+4 Fix base to aluminium; fit LiDAR metal seats and fasten the sensor.
+5 Assemble camera screw/pad on printed holder OFF the rig; the installed
+  LiDAR obstructs a straight underside driver. Verify screw engagement.
+6 Bolt the preassembled holder to its four combined metal stops. Check
+  actual4mm clearance, both cable exits and full battery-door operation.
+7 Fit magnets with flush heads and captured nuts, keeping drains open.
+8 Lower cover into open guides. Lift the whole cover vertically>=125mm
+  for access; no pins or positive latches are fitted. Do not carry by cover.
+9 Test optics, magnet peel/release, holder deflection/recovery, temperatures,
+  service cycles and calibration stability before unattended field use.
+
+LIMITS
+This is geometry screened for supported FDM manufacture. Printer model,
+Z height, slicer, PLA grade, flow, cooling, bridge capability and first-layer
+settings are unknown. View every layer/support in your actual slicer.
+The supplied starting print settings are not a validated machine profile.
+
+PLA now carries the camera and two cover-magnet loads. Thickening/shorter
+spans do not establish hot-weather creep, fatigue life or calibration
+stability. Full PLA beneath LiDAR also reduces full-area metal heat contact.
+Log actual housing/print temperatures and qualify the rig under site loads.
+No FEA, wind/IP, thermal or endurance rating is established. Native optical
+faces remain exposed; sensor envelopes, socket/pupil/door and cable routing
+remain physical checks. Recalibrate the changed camera-LiDAR transform.
+
+REBUILD
+python generate.py
+python audit_printability.py
+python generate_docs.py
+python refresh_viewer.py
+python render_previews.py
+node check_viewer.cjs
+Requires CadQuery2.8, NumPy, trimesh, shapely/rtree, Matplotlib/Pillow; Node
+for control/link checks. Dimensions are coordinated in source and JSON;
+changing a single JSON value is not a general parametric redesign.
+
+CONTENTS
+stl/ prints; step/ assembly and editable parts; templates/ drilling reference;
+preview/ CAD and support-risk images; data/ meshes, holes and audits;
+reviews/ reviewer notes plus final design disposition; references/ OEM manual.

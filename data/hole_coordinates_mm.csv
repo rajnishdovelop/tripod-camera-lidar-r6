@@ -1,0 +1,16 @@
+feature,X_mm,Y_mm,Al_clearance_mm,PLA_clearance_mm,note
+Base M5,-144,-130,5.5,10.4,compression limit OD10 L5.9
+Base M5,-144,0,5.5,10.4,compression limit OD10 L5.9
+Base M5,-144,130,5.5,10.4,compression limit OD10 L5.9
+Base M5,144,-130,5.5,10.4,compression limit OD10 L5.9
+Base M5,144,0,5.5,10.4,compression limit OD10 L5.9
+Base M5,144,130,5.5,10.4,compression limit OD10 L5.9
+Base M5,-60,144,5.5,10.4,compression limit OD10 L5.9
+Base M5,60,144,5.5,10.4,compression limit OD10 L5.9
+PLA holder M6 NEW,-86,-139,6.5,10.4,combined metal limit OD10 L13.9 through 6 base+8 foot
+PLA holder M6 NEW,-86,-24,6.5,10.4,combined metal limit OD10 L13.9 through 6 base+8 foot
+PLA holder M6 NEW,86,-139,6.5,10.4,combined metal limit OD10 L13.9 through 6 base+8 foot
+PLA holder M6 NEW,86,-24,6.5,10.4,combined metal limit OD10 L13.9 through 6 base+8 foot
+LiDAR M5 VERIFY,58.5,-67.5,5.5,18.4,metal sleeve OD18 L6.3; verify OEM datum/handedness
+LiDAR M5 VERIFY,-58.5,-112.5,5.5,18.4,metal sleeve OD18 L6.3; verify OEM datum/handedness
+LiDAR M5 VERIFY,58.5,-112.5,5.5,18.4,metal sleeve OD18 L6.3; verify OEM datum/handedness

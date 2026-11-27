@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360mm" height="390mm" viewBox="0 0 360 390">
+<style>text{font-family:Arial;font-size:3.8px}</style>
+<text x="15" y="12">R6 MAIN PLATE - VERIFY BEFORE DRILLING</text>
+<text x="15" y="19">Black: aluminium holes. Blue: PLA bores. New holder positions differ from R5.</text>
+<rect x="25" y="30" width="304.8" height="304.8" fill="none" stroke="black" stroke-width=".3"/>
+<circle cx="33.400000000000006" cy="52.400000000000006" r="5.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="33.400000000000006" cy="52.400000000000006" r="2.75" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M31.400000000000006,52.400000000000006h4M33.400000000000006,50.400000000000006v4" stroke="black" stroke-width=".15"/>
+<circle cx="33.400000000000006" cy="182.4" r="5.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="33.400000000000006" cy="182.4" r="2.75" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M31.400000000000006,182.4h4M33.400000000000006,180.4v4" stroke="black" stroke-width=".15"/>
+<circle cx="33.400000000000006" cy="312.4" r="5.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="33.400000000000006" cy="312.4" r="2.75" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M31.400000000000006,312.4h4M33.400000000000006,310.4v4" stroke="black" stroke-width=".15"/>
+<circle cx="321.4" cy="52.400000000000006" r="5.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="321.4" cy="52.400000000000006" r="2.75" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M319.4,52.400000000000006h4M321.4,50.400000000000006v4" stroke="black" stroke-width=".15"/>
+<circle cx="321.4" cy="182.4" r="5.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="321.4" cy="182.4" r="2.75" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M319.4,182.4h4M321.4,180.4v4" stroke="black" stroke-width=".15"/>
+<circle cx="321.4" cy="312.4" r="5.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="321.4" cy="312.4" r="2.75" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M319.4,312.4h4M321.4,310.4v4" stroke="black" stroke-width=".15"/>
+<circle cx="117.4" cy="326.4" r="5.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="117.4" cy="326.4" r="2.75" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M115.4,326.4h4M117.4,324.4v4" stroke="black" stroke-width=".15"/>
+<circle cx="237.4" cy="326.4" r="5.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="237.4" cy="326.4" r="2.75" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M235.4,326.4h4M237.4,324.4v4" stroke="black" stroke-width=".15"/>
+<circle cx="91.4" cy="43.400000000000006" r="5.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="91.4" cy="43.400000000000006" r="3.25" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M89.4,43.400000000000006h4M91.4,41.400000000000006v4" stroke="black" stroke-width=".15"/>
+<circle cx="91.4" cy="158.4" r="5.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="91.4" cy="158.4" r="3.25" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M89.4,158.4h4M91.4,156.4v4" stroke="black" stroke-width=".15"/>
+<circle cx="263.4" cy="43.400000000000006" r="5.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="263.4" cy="43.400000000000006" r="3.25" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M261.4,43.400000000000006h4M263.4,41.400000000000006v4" stroke="black" stroke-width=".15"/>
+<circle cx="263.4" cy="158.4" r="5.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="263.4" cy="158.4" r="3.25" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M261.4,158.4h4M263.4,156.4v4" stroke="black" stroke-width=".15"/>
+<circle cx="235.9" cy="114.9" r="9.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="235.9" cy="114.9" r="2.75" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M233.9,114.9h4M235.9,112.9v4" stroke="black" stroke-width=".15"/>
+<circle cx="118.9" cy="69.9" r="9.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="118.9" cy="69.9" r="2.75" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M116.9,69.9h4M118.9,67.9v4" stroke="black" stroke-width=".15"/>
+<circle cx="235.9" cy="69.9" r="9.2" fill="none" stroke="#348bc1" stroke-width=".3"/>
+<circle cx="235.9" cy="69.9" r="2.75" fill="none" stroke="black" stroke-width=".3"/>
+<path d="M233.9,69.9h4M235.9,67.9v4" stroke="black" stroke-width=".15"/>
+<text x="145" y="27">FRONT / -Y</text>
+<path d="M173.4 182.4h8M177.4 178.4v8" stroke="#888" stroke-width=".2"/>
+<text x="182" y="185">0,0</text>
+<text x="25" y="345">Print actual size / 100%. Check the 50 mm scale before using.</text>
+<path d="M25 354h50M25 351v6M75 351v6" stroke="black" stroke-width=".4"/>
+<text x="40" y="363">50 mm</text>
+<text x="25" y="373">Verify sensor datum, handedness, tripod interface and all measured screw stacks.</text>
+<text x="25" y="380">Holder anchors X +/-86, Y -139/-24. See hole_coordinates_mm.csv.</text>
+</svg>

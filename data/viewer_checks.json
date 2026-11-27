@@ -1,0 +1,20 @@
+{
+  "javascript_smoke_test": "PASS",
+  "controls_tested": [
+    "assembled",
+    "exploded",
+    "single cover removal preserves full base",
+    "explode slider",
+    "3D / front / side / top",
+    "FOV toggle",
+    "visibility toggles",
+    "tabs",
+    "orbit",
+    "pan",
+    "zoom",
+    "reset"
+  ],
+  "local_links": "PASS",
+  "rendering": "Browser/GPU rendering not tested. Static previews independently rendered from the CAD mesh with a software depth buffer.",
+  "triangles": 68498
+}

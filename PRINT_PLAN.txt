@@ -1,0 +1,71 @@
+R6 - PRINT PLAN / 0.6mm NOZZLE
+No machine-specific G-code. Assumed0.30mm layer, starting trial only.
+
+GENERAL STARTING SETTINGS
+0.60-0.66mm line width;6 perimeters for shell/base,8 for holder.
+8 top/bottom layers. Suggested infill:40-50% base,50-60% holder,
+20-30% cover; solid local modifiers around foot/magnet/camera/fastener seats.
+Use filament supplier temperature range and a calibrated flow/cooling profile.
+Do not adopt a generic high-speed volumetric flow on an unknown printer.
+Support contact gap/density/interface must be calibrated to your PLA/slicer.
+Inspect all bottom skins and hardware seats after support removal.
+
+01 BASE - FLAT AS SUPPLIED
+304.8x304.8x18.0, large contact area, four bed-contact regions connected
+above the shallow crossing drain grooves. No36mm blind-pocket bridge.
+Short4mm drain-groove and7.4mm captive-nut roofs require bridge calibration.
+Allow brim if needed for actual adhesion; do not hide poor bed levelling.
+Avoid inaccessible support debris in nut channels, sleeve bores and drains.
+
+02 PLA HOLDER - DECK/TOP FACE DOWN AS SUPPLIED
+192x145x53.1. Connected T-shaped deck gives about8043mm2 initial contact.
+Camera-head and underside nut recesses face upward during printing.
+Use LOCAL removable supports under four outboard foot-pad overhangs and
+any other transition shown unsupported by the actual slicer. Main cross-web
+and island grow from the bed rather than being a140mm unsupported roof.
+Do not rotate sideways just to save supports: it changes the load/layer
+relationship. Deck-down keeps bridge spans in XY. Feet-down is possible
+with much more accessible bridge/camera-island support, but is not default.
+Keep bore/nut support material fully removable. Inspect roots for cracks,
+layer gaps, warp and support damage. Do not force sleeves into undersized holes.
+
+03 COVER - FRONT OPENING DOWN AS SUPPLIED
+278x112.3x291. Confirm at least300mm usable machine Z plus toolhead/brim
+space. It is a tall print: use appropriate brim and stable support scaffolds.
+The main roofs become nearly vertical; support demand is reduced but not zero.
+Enforce support for the leading faces of all magnetic feet, the two bridge
+bosses, the raised-camera rear step and final rear-wall closure. Horizontal
+magnet pockets and captive-nut channels need local bridge/support inspection.
+The geometry audit detects unsupported new islands near print Z12.15,
+76.05,156.15 and252.15; these correspond to cover feet entering the print.
+This is not an exhaustive support list. Inspect every actual slicer layer.
+Remove scaffolds through open front/bottom/cable portal; do not leave support
+in magnet seating faces, screw holes, nut channels or the camera void.
+
+05 COVER UPRIGHT - ALTERNATIVE TO03, NEVER AN ADDITIONAL PART
+278x291x112.3. Allow at least125mm usable Z. Support both broad roofs,
+step, feet and bosses. Several feet begin above the bed, so build-plate-only
+automatic support may miss internal ledges; inspect supports-everywhere or
+paint/enforce as appropriate. Remove all through open front/bottom.
+This alternative has much more downward-facing roof area than03 and may
+use substantially more support. No support-volume/print-time estimate given.
+
+04 COUPON - PRINT FIRST
+100x45x8. Check real coated magnets in20.2/20.4/20.6 pockets and actual
+stop/bolt holes. Bridge/nut/pocket fit must be verified with the selected
+profile; dimensional accuracy cannot be inferred from nozzle size alone.
+
+AUDIT STATUS
+All5STLs: closed, consistent orientation, one component, positive volume.
+All layer sections at0.30mm processed without topology errors.
+All fit1000x1000XY with15mm brim allowance; printer Z still unknown.
+Downward face area and layer growth are support-risk metrics, NOT a slicer
+preview, support toolpaths, adhesion guarantee or strength qualification.
+
+FINAL SLICER / PHYSICAL CHECK
+Select actual printer/nozzle/material, confirm scale and orientation, enable
+and inspect supports, inspect every layer for floating islands/gaps, verify
+nozzle/bed limits and estimated material/flow. Print fit/bridge trials before
+full parts. Fasten/clamp with actual hardware, check camera/LiDAR field and
+door/cable service, then test PLA temperature, magnet peel and calibration
+drift. No validated outdoor life is claimed for this all-PLA holder.

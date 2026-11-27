@@ -1,0 +1,186 @@
+R6 PRINTED CAMERA-HOLDER MECHANICAL REVIEW
+27 November 2026 - fresh_mechanics sub-agent
+Scope: the user now explicitly requests a PLA-printed camera holder too.
+Only this review file was written; main CAD was not edited.
+
+FINAL ROOT-SELECTED LAYOUT
+
+The full base remains 304.8 x 304.8 x 6 mm PLA over the existing aluminium.
+The LiDAR remains on three 6.3 mm proud metal supports, with conservative
+top Z45.1. Instrument screw engagement must include that support height.
+
+The replacement holder is a separate, one-piece PLA gantry with four nearby
+feet and a thick bridge, rather than a long thin rear metal cantilever.
+Its nominal geometry is:
+- Four M6 foot axes: X+/-86, Y-139/-24.
+- Feet: X70..96 and its mirror; Y-153..-125 and Y-38..-10; Z6..14.
+- Side frames: X70..78 and its mirror; Y-151..-12; Z6..59.1.
+- Each side portal is defined in Y/Z by
+  (-127,5), (-127,33), (-119,41), (-44,41), (-36,33), (-36,5).
+- Central camera island: X+/-25, Y-155..-90, Z49.1..59.1.
+- Rear cross-web: X+/-78, Y-120..-90, same Z49.1..59.1.
+- Camera nominal front is Y-157, screw near Y-143, with an 18 mm slot.
+- Camera pad raises its bottom to Z60.1; body top is Z110.9.
+
+The 4 mm dimension is between bridge underside Z49.1 and conservative
+LiDAR top Z45.1. It is not a claim that every foot/side-frame surface is
+above the sensor: the side structures descend outside its footprint.
+
+WHY THIS IS A BETTER PRINTED LOAD PATH
+
+The front feet are near the camera instead of placing its entire load on
+a roughly 200 mm rear arm. The camera fixing is about 23 mm forward of the
+rear cross-web's front edge, not a long unsupported rear cantilever.
+The 10 mm island and 30 mm-long transverse web provide substantial section
+depth; four nearby columns transfer load into broad feet and main aluminium.
+No whole-assembly stiffness, printed strength or fatigue life is established
+by these geometric improvements.
+
+Keep the large inner root transitions, continuous outer girders and rear
+web. Do not remove the web merely to reduce filament. The camera sides
+overhang the X+/-25 island by about 10.9 mm, leaving room below its side
+door/latch area. The actual door and battery extraction still need a trial
+with the camera mounting screw fixed. The body envelope is not a hinge model.
+
+PORTAL AND FIXTURE CLEARANCE
+
+The representative raised cable corridor is approximately Z16..32 and
+Y-99..-83. That whole Y range falls under the portal's flat ceiling Z41,
+not only beneath an isolated high point. There is about 9 mm nominal
+vertical space to that envelope. Check the actual harness, both connectors,
+bend/slack requirements, fastener ends and insertion/removal path.
+
+The nominal sensor flange/support envelope reaches roughly X+/-67.5;
+side-frame inner faces at X+/-70 leave about 2.5 mm horizontal clearance.
+Include print warp, hole-position variation, actual sensor revision and
+mounting-pad shape in the fit check. Do not force the gantry over a sensor
+that rubs or changes its alignment.
+
+The front feet end near Y-125, behind the sensor's front optical plane;
+the bridge nose Y-155 is also nominally behind front plane Y-157. Keep all
+hardware envelopes in the independent camera and LiDAR viewing-space tests.
+
+CAMERA FIXING AND RECESSED HEAD
+
+A normal 3 mm screw head plus washer hanging below the bridge would almost
+consume the 4 mm gap. The selected underside recess is therefore necessary:
+- Pocket diameter 20, Z49.1..54.1.
+- Washer Z53.6..54.1.
+- Low head Z50.6..53.6.
+- Remaining top ligament above the pocket is 5 mm, up to Z59.1.
+
+Nothing from this fixing should project below Z49.1. Select the actual
+1/4-20 screw/socket and washer from measured camera depth. The illustrated
+10.5 mm stem is not a procurement approval or a common-size guarantee.
+With 5 mm skin + 1 mm pad + 0.5 mm washer, engagement is approximately
+E=L-6.5 mm; the actual head length convention and stack must be checked.
+Never bottom a screw in the camera or substitute a proud head without
+rechecking the external clearance.
+
+The pocket protects the clearance but does not create convenient tool space.
+A standard L-key cannot be assumed to enter a 4 mm underside gap. Assemble
+and align the camera onto the holder off the sensor, then lower the
+camera/holder assembly over the LiDAR and fasten the four accessible feet.
+Routine battery service should only lift the cover and open the camera's
+real side door; do not loosen its calibration screw during that operation.
+
+FOOT FASTENERS / COMPRESSION LIMITERS
+
+Feet seat directly on the base at Z6: there is no air gap below them.
+Combined base+foot stack is 14 mm. The selected four limiters are plain
+metal 10 OD / 6.5 ID x 13.9 long, with the M6 clamp intended to take up a
+nominal 0.1 mm of local plastic compression before reaching the metal stop.
+Measure actual prints, seating and washer dimensions. This is a design
+intent, not a safe torque or compression rating. Do not force a bowed or
+cracking print down to the nominal CAD stop.
+
+This resolves the rejected arrangement in which a plain 14.2 mm tube would
+pass through a clearance hole while an 8 mm foot floated above the base at
+Z6.3. A plain tube cannot supply a bearing shoulder to a foot underside.
+R6 instead has contiguous base/foot bearing. It controls maximum bolt
+compression, but the printed holder still carries the camera load and can
+creep or soften in heat. Do not describe it as a metal calibration spine.
+
+Final permanent mounting count, with R5's other anchors retained:
+- Eight M5 base clamp bolts and eight 10 OD/5.5 ID, nominal 5.9 mm limiters.
+- Four M6 holder foot bolts and four 10 OD/6.5 ID, nominal 13.9 mm limiters.
+- Three measured-length M5 LiDAR screws and three 18 OD/5.5 ID x 6.3 supports.
+- One selected 1/4-20 camera screw, washer and pad.
+- Ten opposing magnet pairs: 20 magnets and 20 matched M4 screw/nut sets,
+  eight pairs on base, two on holder.
+There are 15 support/limiter pieces (8+4+3). New M6 holder axes differ from
+the old metal-spine axes: the new plate template must be used.
+
+SHELF MAGNET SEAT DETAIL - RESOLVED FINAL STACK
+
+The final two holder magnet seats are X+/-48, Y-105, behind the nominal
+camera body rear and within the rear web. Their fixed 20 x 5 magnets sit ON
+TOP of the bridge, Z59.1..64.1; there is no 5.1 mm-deep upper pocket in the
+holder. Only the M4 through-hole and 3.6 mm-deep underside nut recess remain,
+so 6.4 mm of the 10 mm bridge remains above the recess. This resolves the
+thin 1.3 mm retaining-web concern identified for the rejected pocketed option.
+
+The cover foot begins near Z64.2, with a blind 20.4 diameter x 5.1 recess and
+nut channel 7.5..11.1 above that face. Its nominal boss top is 78.5. Ensure the
+full nut channel/captive material is preserved rather than trimmed by the
+lower roof plane, and verify it clears the camera body/upper void. Match
+all hard seating faces and magnetic gaps in the whole-cover assembly; do
+not infer that a standalone floating magnet face defines its own stop.
+Keep actual countersinks/heads flush and include coating/warpage in the
+seating and corner-peel tests. No printed strength follows from thickness
+alone.
+
+PRINT ORIENTATION WITH THE CONFIRMED 0.6 MM NOZZLE
+
+Default to feet-down with accessible local supports under the camera
+island, rear cross-web and any arch areas required by the slicer. This
+keeps the bridge's left-right bending span in the XY layer plane and the
+columns mainly under compression from camera weight.
+
+Do not automatically claim a side-on print is stronger. It can put the
+bridge span along the build direction, so its main bending tension crosses
+layer interfaces; its far-side feet may also appear as unsupported islands.
+Only a printed/tested alternative orientation can establish a real benefit.
+
+For trials with a 0.6 mm nozzle, 0.24 or 0.30 mm layers are reasonable
+starting values. A 3.6 mm shell corresponds to six nominal extrusion lines
+and to 15 layers at 0.24 or 12 at 0.30 when horizontal. Actual extrusion
+width, wall planner, flow, cooling and support interface must be calibrated.
+Use locally solid foot roots, arch shoulders, camera island and nut seats;
+do not claim an infill percentage alone proves strength. Keep support
+removal paths open before installing instruments and reject root gouges,
+cracks, poor layer bonds or warped feet.
+
+SINGLE MAGNETIC COVER
+
+The root-selected shell is one stepped cover, with no pins or latches.
+Retain passive non-hooked guides and controlled magnetic seating gaps.
+The new lower roof top is 72.4 and upper roof top 120.3, with 3.6 mm roof
+thickness. Recheck every roof/step underside against the printed holder,
+camera, magnet bosses and complete vertical removal path after any change.
+The printed holder's new height changes the camera-LiDAR transform: calibrate
+the actual finished rig, not the previous metal-holder coordinates.
+
+Measure assembled straight pull, corner peel and rocking at the real paint,
+magnet coating and print gap. A corner can release before a nominal total
+pull target is reached. The explicit magnetic-only choice has no independent
+positive wind restraint; do not silently add a pin, or infer a wind rating
+from magnet count/catalog force. Test appropriate operating limits on the
+anchored complete tripod.
+
+MATERIAL / RELEASE LIMITS
+
+The user explicitly requests ordinary white PLA for the holder. Respect the
+material choice in files, but keep its limit clear: thicker sections and
+shorter spans do not make PLA heat resistant or establish long outdoor life.
+The printed camera holder is again part of the calibration load path.
+Log device/print temperatures, monitor permanent deflection and check
+alignment after thermal soak and repeated service. No FEA, fatigue life,
+thermal qualification, camera-retention rating or wind/IP rating has been
+established by this review.
+
+Required release evidence: actual flange/pad datum and socket depth;
+selected screws/washer engagement and no bottoming; proper limiter seating;
+full cable and battery-door motion; independent viewing-space tests of all
+fasteners; complete cover lift; magnet-web and corner-peel cycles; printed
+root/layer quality; and actual tripod load/anti-rotation stability.

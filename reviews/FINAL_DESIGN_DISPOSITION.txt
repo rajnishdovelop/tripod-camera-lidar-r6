@@ -1,0 +1,53 @@
+R6 FINAL DESIGN / PRINT ORIENTATION DISPOSITION
+27 November 2026
+
+R6 supersedes R5 after user clarified camera holder is also printed PLA,
+and confirmed a0.6mm nozzle. Other printer/profile details remain unknown.
+
+ADOPTED STRUCTURE
+One full base; one printed bridge with8mm side frames/four feet,10mm deck,
+short50mm camera island and30mm-deep rear cross-web; one operational shell.
+The old3mm metal cantilever is not supplied as a PLA equivalent.
+Four M6 combined clamp stops nominal13.9 through6mm base+8mm foot;
+feet sit on PLA atZ6 without an air gap. Three LiDAR metal seats remain6.3.
+Camera60.1..110.9; bridge underside49.1,4mm above LiDAR maximum45.1.
+Two bridge magnets nowX+/-48/Y-105; all10pairs remain vertical-facing.
+
+REVIEW ALTERNATIVE RESOLVED
+The mechanical reviewer initially recommended feet-down supported printing
+over SIDEWAYS printing. The print reviewer then proposed DECK-DOWN, a180deg
+flip aboutX, not sideways. This keeps the bridge spans in XY and starts on
+the connected flat T-shaped deck. The final oriented STL uses DECK-DOWN.
+Its downward-face screen is1804.41mm2 versus7019.35 feet-down (74.3% less),
+with8043.35mm2 first-midlayer contact. It still needs local foot supports.
+The review note's earlier feet-down wording is an option, not the supplied
+orientation. No material strength advantage is inferred from face area.
+
+COVER OPTIONS
+Main03 front-opening-down:278x112.3x291; verify>=300usableZ.
+Alternative05 upright:278x291x112.3; verify>=125usableZ; more roof supports.
+They are the SAME shell, not two installed components. Roof/walls3.6.
+Front-down face screen24465.95mm2 versus89352.89 upright (72.6% less).
+This is a face-normal area comparison, not support volume or print time.
+All choices remain supported FDM prints. No actual slicer/G-code run claimed.
+
+FAULT FOUND AND FIXED
+The first PLA-holder STL had a mesh boundary at a tangent between the18mm
+slot and18mm camera-head recess. Slot changed to16mm; all final meshes and
+layer sections pass. Slot/socket alignment still requires the real camera.
+Default base's36mm blind roof was removed to avoid that unsupported bridge;
+actual tripod fixing must finish flush/below metal or get a measured relief.
+
+FINAL VERIFICATION
+Five valid STL meshes (three installed, one cover orientation alternative,
+one coupon). Independent sensor viewing-space tests include the other
+instrument. Main parts have no modeled overlap;15 cover lift positions clear.
+Per-file0.30mm sections and downward-face support risks are in the audit.
+No installed machine slicer was found in ordinary app paths. Printer model,
+Z height, profile and real PLA grade are not known. Geometry screening cannot
+replace actual slicing, trial printing or thermal/load/cycle qualification.
+
+PLA LIMIT
+The printed holder carries camera and cover-magnet forces, including upward
+peel during removal. Metal clamp stops do not eliminate PLA creep. Qualify
+temperatures, deflection/recovery, layer quality and sensor calibration.

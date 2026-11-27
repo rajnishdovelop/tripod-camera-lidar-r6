@@ -1,0 +1,187 @@
+R6 PRINTED U-BRIDGE - OPTICAL / ACCESS REVIEW
+27 November 2026
+Independent sub-agent: fresh_optics
+No main CAD files edited.
+
+PROPOSED R6 STACK
+
+Coordinate convention: Z0 main aluminium top; -Y forward; +X right; mm.
+LiDAR stays on its selectedZ6.3 datum with conservative topZ45.1.
+Camera and LiDAR body-front reference planes stay aligned atY=-157.
+
+Proposed printed bridge:
+  Lowest top-deck undersideZ49.1 =4 mm above conservative LiDAR top.
+  Top-deck thickness10; upper surfaceZ59.1.
+  Pad1; camera bodyZ60.1..110.9.
+  Bridge top noseY=-155, behind both front reference planes.
+  Bridge legs outsideX+/-70; their Y positions must avoid connectors/flanges.
+
+Existing single stepped cover:
+  Minimum low-roof undersideZ68.98, so global deck clearance is9.88 mm.
+  Raised camera voidX+/-43.8/44, Y[-154,-110], must remain open.
+  If the upper roof remains atZ125.9, its leading camera-top gap becomes
+  about15 mm, rather than the previousR5 gap; actual roof slope must also be
+  included. More air gap is not the same as better solar shading.
+
+CONSERVATIVE MUTUAL OPTICAL RESULT
+
+The R6 aligned-front layout remains feasible. The LiDAR lies behind the
+camera reference plane. With the illustrative LiDAR window projecting0.5 mm
+toY=-157.5, the camera's inflated lower bound there is:
+  60.1-0.5*tan78 =57.7477.
+This stays12.6477 mm above the conservative LiDAR top45.1.
+
+The camera body begins at the same plane above60.1, while the LiDAR near
+rectangle ends45.1. Using the previous illustrative lens7 mm forward and
+21 mm above camera bottom:
+  LiDAR upper bound =45.1+7*tan7 =45.9595;
+  illustrative lens bottom =60.1+21 =81.1;
+  vertical margin =35.1405 mm.
+The actual pupil/lens/door geometry remains unmeasured.
+
+The deck noseY=-155 is2 mm behind the reference planes. All front fillets,
+feet, magnet seats and screw heads must also be included in the exact
+keep-out check. A bridge foot should not project forward of the LiDAR just
+because its top deck does not. Forward support material at low Z can block
+the scanner even when the camera housing itself is well above the beam.
+
+Do not move the camera rearwards to compensate for a socket position.
+The camera-bottom/LiDAR-top separation is15 mm, giving an inflated bound:
+  15/tan78 =3.1883 mm.
+After the0.5 mm modelled window projection, only about2.69 mm rearward shift
+is available before this conservative camera cone can meet the LiDAR top.
+Keep the actual camera front atY<=-157 and inspect the widest actual frame.
+
+EXACT KEEP-OUT LOFTS FOR R6
+
+Use independent closed ruled lofts with matching near/far vertex order.
+Include the other sensor and all printed/metal supports, screws, magnets
+and complete cover. Exclude only the target sensor's own body/lens/window.
+
+Camera nearY=-157:
+  X[-35.9,35.9], Z[60.1,110.9].
+Camera farY=-257, depth100:
+  X[-35.9-100*tan78,35.9+100*tan78],
+  Z[60.1-100*tan78,110.9+100*tan78].
+
+LiDAR nearY=-157:
+  X[-68,68], Z[6.3,45.1].
+LiDAR farY=-257:
+  X[-68-100*tan60,68+100*tan60],
+  Z[6.3-100*tan13,45.1+100*tan7].
+
+All angles are degrees. Extend the far plane if any obstacle goes beyond
+it. Use a stated small BREP volume tolerance such as0.001 mm^3. The result
+is a conservative geometry screen, not calibrated optics or measured FoV.
+
+CABLE CORRIDOR IS THE MAIN U-BRIDGE RISK
+
+Do not extend a solid left support wall fromY=-155 to0 across the connector
+zone. R5's actual protection opening reserves roughlyY[-115,-49] at the left
+side, and the80 mm cable corridor leaves the sensor acrossX approximately
+-71 toward-151. A new left wall at|X|70..82 through that Y range will cut
+the cable route. Additional connector geometry and bend allowance remain
+supplied-hardware checks, not one universal cylinder.
+
+An indicative front leg bandY[-149,-129] avoids the reserved side opening
+and the nominal front flange row aroundY=-112.5. It also remains on the main
+plate, whose front edge isY=-152.4; the top can overhang modestly toY=-155.
+This band is a starting proposal, not an OEM mounting layout. Preserve at
+least the current8 cm outlet clearance in the actual exit direction.
+
+The existing side magnet posts are centredX+/-116, with inner edges near
+|X|98. Bridge legs/feet occupying|X|70..94 can in principle fit between the
+conservative flange end near|X|67 and those posts, but available margins are
+only a few mm. Check exact plate seats, bolt heads, radii and sleeve tools.
+Do not assume a wide U-foot can occupy the old post volume.
+
+BATTERY ACCESS MUST NOT REGRESS TO A WIDE FLAT PLATFORM
+
+A full-width top deck only1 mm below the camera again obstructs fingers
+pulling a lower side-door latch. Preserve a narrow camera island around
+X+/-25 with generous bilateral relief toward|X|70 at the camera Y zone.
+The top camera body extends to|X|35.9, leaving about10.9 mm overhang beside
+that island. Retain the outer structural arms and connect them through a
+rear header behind the camera, if necessary, instead of filling the whole
+area beneath its side edges.
+
+Suggested service proxy update for the lower camera:
+  Mirror radius8 capsules alongX40..60, atZ60.1 and Y=-151,-140,-129.
+  Their extrema are|X|32..68, Z52.1..68.1, so a solid deckZ49.1..59.1
+  intersects them unless the side scallops are retained.
+  Approach capsulesX60..110 atZ79.1, radius8, clear a59.1 top deck.
+  Check a vertical transition atX50 fromZ60.1 to79.1, radius8.
+Use fixed fixture parts as obstacles, with the hood removed; closed camera
+overlap is intentional for these finger-space allowances. They are not a
+manufacturer-exact door sweep or proof of gloved access.
+
+A true full-width U cross-member directly below the camera side latch may
+conflict with these finger spaces. A rear header plus short central camera
+tongue can retain the one-print holder while keeping side-door relief.
+That load path and printing orientation require mechanical review.
+
+SHORTER DECK / SHELF MAGNET PROPOSAL
+
+The existing two shelf magnets at(0,-92) and(0,-60) encourage a long deck
+over the LiDAR. A lateral pair behind the camera can shorten the deck:
+  candidate centres approximatelyX+/-48, Y=-105 (or slightly rearwards).
+  A28 mm pad then starts nearY=-119,4.4 mm behind the nominal camera rear
+  Y=-123.4, and around2 mm behind the old finger-proxy rear extentY=-121.
+  Deck can end nearY=-90 rather than0/+34.
+
+This distributes the two seats across the width and avoids placing them
+beside the camera door atY near-140. A more rearwardY around-100/-92 gives
+additional service margin but increases the small rear overhang. Choose
+the final station from the actual cover bosses, door trial and support
+load path, not solely from the camera housing rectangle.
+
+The raised-camera-void boundary is not itself an obstacle; the actual
+camera/body and service space are. Bosses nearY=-105 are behind the camera
+but can meet the upper hood's rear step and side walls. Check that they are
+connected, printable and lift without catching the bridge. Recompute the
+ten magnetic mate heights from the new59.1 deck, not the old65.1 shelf.
+
+Magnet pull loads the holder during every cover removal. Size and test the
+printed holder against measured cover peel/pull, not only the roughly159 g
+camera weight. A wide PLA bridge is not automatically creep/fatigue safe.
+
+COVER AND TOOL CHECKS
+
+All low roof panels lie above the proposed59.1 deck; the minimum nominal
+gap is9.88 mm. The camera still penetrates the low-roof height, so the raised
+void remains necessary: low wings outsideX+/-44 and a rear roof behindY-110
+can pass vertically around the camera. Do not fill this void during the
+holder simplification.
+
+A preassembled low-head camera screw is behind the LiDAR plane and is not
+an optical obstruction. Straight underside driver access is blocked by the
+sensor. With only4 mm deck clearance, do not promise camera screw service
+after LiDAR installation unless the actual tool/head path is tested.
+Ordinary battery changes should not require loosening the mount.
+
+Check the full single-cover vertical removal against the new bridge, feet,
+magnet bosses, guide rails, camera, LiDAR and all hardware, at seated and
+many lift positions. Check actual cable routes and support removal access.
+
+ENVIRONMENTAL / MATERIAL LIMITS
+
+Lowering the camera under an unchanged high bonnet increases the upper
+gap, so body-top shade can decrease despite better compactness of the
+holder. If the roof underside is125.9 and camera top110.9, leading gap is
+15 mm; use the actual front setback and roof slope in any shadow estimate.
+
+The full PLA base and printed holder still need temperature/creep trials.
+The manufacturer recommends flat metal LiDAR mounting; limited sleeves
+provide a different thermal path from full-area aluminium. Do not infer
+thermal adequacy, long outdoor PLA life, wind rating or an IP rating from
+this geometric layout. Optical faces remain exposed to some sun and rain.
+
+PRIMARY REFERENCES ALREADY CONSULTED
+Seyond E1X manual v1.3.1 (flat metal mount, cable allowance, scan angles):
+https://www.seyond.com/wp-content/uploads/2025/03/Seyond-Robin-E1X_LiDAR_User-Manual_EN_V1.3.1_20250114.pdf
+GoPro HERO13 dimensions, mounting and side-door setup guidance:
+https://gopro.com/en/us/shop/cameras/buy/hero13black/CHDHX-131-master.html?tab=tech-specs
+https://gopro.com/en/vg/out-of-the-box-experience/hero-13-black
+
+Actual pupil, camera socket/door, supplied sensor datum, thermal endurance
+and magnetic retention remain physical release checks.

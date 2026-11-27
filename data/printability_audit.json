@@ -1,0 +1,185 @@
+{
+  "method": "0.3 mm planar mesh sections, first midlayer0.15; 45-degree layer growth allowance0.3; downward normals greater than45 degrees above bed. No extrusion paths, support generation, flow/cooling simulation or printer execution.",
+  "nozzle_mm": 0.6,
+  "layer_height_assumed_mm": 0.3,
+  "printer_model": "Unknown",
+  "slicer": "No installed slicer found in ordinary app paths; no G-code produced",
+  "parts": [
+    {
+      "part": "01_full_PLA_base_304_8mm",
+      "installed": true,
+      "size_mm": [
+        304.8,
+        304.8,
+        18.0
+      ],
+      "bed_contact_area_at_first_midlayer_mm2": 88745.69,
+      "bed_components": 4,
+      "section_layers": 60,
+      "section_errors": 0,
+      "downward_face_projected_area_above_bed_mm2": 3478.36,
+      "max_new_area_beyond_45_degree_layer_growth_mm2": 1991.74,
+      "unsupported_island_births": [],
+      "fits_1000mm_XY_with_15mm_brim": true,
+      "usable_Z_to_confirm_mm": 23,
+      "supports": "See per-part support plan; a nonzero screen is not itself a print failure."
+    },
+    {
+      "part": "02_PLA_camera_bridge",
+      "installed": true,
+      "size_mm": [
+        192.0,
+        145.0,
+        53.1
+      ],
+      "bed_contact_area_at_first_midlayer_mm2": 8043.35,
+      "bed_components": 1,
+      "section_layers": 177,
+      "section_errors": 0,
+      "downward_face_projected_area_above_bed_mm2": 1804.41,
+      "max_new_area_beyond_45_degree_layer_growth_mm2": 1755.84,
+      "unsupported_island_births": [],
+      "fits_1000mm_XY_with_15mm_brim": true,
+      "usable_Z_to_confirm_mm": 59,
+      "supports": "See per-part support plan; a nonzero screen is not itself a print failure.",
+      "feet_down_comparison_downward_area_mm2": 7019.35,
+      "deck_down_reduction_percent": 74.3
+    },
+    {
+      "part": "03_single_cover_FRONT_DOWN",
+      "installed": true,
+      "size_mm": [
+        278.0,
+        112.3,
+        291.0
+      ],
+      "bed_contact_area_at_first_midlayer_mm2": 1803.56,
+      "bed_components": 1,
+      "section_layers": 970,
+      "section_errors": 0,
+      "downward_face_projected_area_above_bed_mm2": 24465.95,
+      "max_new_area_beyond_45_degree_layer_growth_mm2": 12533.51,
+      "unsupported_island_births": [
+        {
+          "z_mm": 12.15,
+          "area_mm2": 361.92
+        },
+        {
+          "z_mm": 12.15,
+          "area_mm2": 361.92
+        },
+        {
+          "z_mm": 76.05,
+          "area_mm2": 350.91
+        },
+        {
+          "z_mm": 76.05,
+          "area_mm2": 350.91
+        },
+        {
+          "z_mm": 156.15,
+          "area_mm2": 361.92
+        },
+        {
+          "z_mm": 156.15,
+          "area_mm2": 361.92
+        },
+        {
+          "z_mm": 252.15,
+          "area_mm2": 361.92
+        },
+        {
+          "z_mm": 252.15,
+          "area_mm2": 361.92
+        }
+      ],
+      "fits_1000mm_XY_with_15mm_brim": true,
+      "usable_Z_to_confirm_mm": 296,
+      "supports": "See per-part support plan; a nonzero screen is not itself a print failure."
+    },
+    {
+      "part": "05_ALTERNATIVE_same_cover_UPRIGHT",
+      "installed": false,
+      "size_mm": [
+        278.0,
+        291.0,
+        112.3
+      ],
+      "bed_contact_area_at_first_midlayer_mm2": 2832.48,
+      "bed_components": 2,
+      "section_layers": 374,
+      "section_errors": 0,
+      "downward_face_projected_area_above_bed_mm2": 89352.89,
+      "max_new_area_beyond_45_degree_layer_growth_mm2": 7068.65,
+      "unsupported_island_births": [
+        {
+          "z_mm": 10.05,
+          "area_mm2": 883.58
+        },
+        {
+          "z_mm": 10.05,
+          "area_mm2": 883.58
+        },
+        {
+          "z_mm": 10.05,
+          "area_mm2": 883.58
+        },
+        {
+          "z_mm": 10.05,
+          "area_mm2": 883.58
+        },
+        {
+          "z_mm": 10.05,
+          "area_mm2": 883.58
+        },
+        {
+          "z_mm": 10.05,
+          "area_mm2": 883.58
+        },
+        {
+          "z_mm": 10.05,
+          "area_mm2": 883.58
+        },
+        {
+          "z_mm": 10.05,
+          "area_mm2": 883.58
+        },
+        {
+          "z_mm": 56.25,
+          "area_mm2": 625.6
+        },
+        {
+          "z_mm": 56.25,
+          "area_mm2": 625.6
+        }
+      ],
+      "fits_1000mm_XY_with_15mm_brim": true,
+      "usable_Z_to_confirm_mm": 118,
+      "supports": "See per-part support plan; a nonzero screen is not itself a print failure."
+    },
+    {
+      "part": "04_optional_magnet_fit_coupon",
+      "installed": false,
+      "size_mm": [
+        100.0,
+        45.0,
+        8.0
+      ],
+      "bed_contact_area_at_first_midlayer_mm2": 4245.31,
+      "bed_components": 1,
+      "section_layers": 27,
+      "section_errors": 0,
+      "downward_face_projected_area_above_bed_mm2": 0.0,
+      "max_new_area_beyond_45_degree_layer_growth_mm2": 0,
+      "unsupported_island_births": [],
+      "fits_1000mm_XY_with_15mm_brim": true,
+      "usable_Z_to_confirm_mm": 13,
+      "supports": "See per-part support plan; a nonzero screen is not itself a print failure."
+    }
+  ],
+  "limitations": [
+    "Section topology and face normals identify support risks, not support volumes or printed strength.",
+    "A part with support-risk faces is printable only with an appropriate validated support/removal plan.",
+    "Printer Z, machine profile, PLA grade, temperatures, shrinkage, cooling and adhesion must be confirmed."
+  ]
+}

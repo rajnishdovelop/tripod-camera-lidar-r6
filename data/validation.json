@@ -1,0 +1,202 @@
+{
+  "revision": "R6 PLA bridge / 0.6 mm nozzle printability revision - 27 November 2026",
+  "mesh_checks": [
+    {
+      "part": "01_full_PLA_base_304_8mm",
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "size_mm": [
+        304.8,
+        304.8,
+        18.0
+      ],
+      "triangles": 22256,
+      "solid_volume_cm3": 645.81
+    },
+    {
+      "part": "02_PLA_camera_bridge",
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "size_mm": [
+        192.0,
+        145.0,
+        53.1
+      ],
+      "triangles": 3620,
+      "solid_volume_cm3": 139.78
+    },
+    {
+      "part": "03_single_cover_FRONT_DOWN",
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "size_mm": [
+        278.0,
+        112.3,
+        291.0
+      ],
+      "triangles": 16598,
+      "solid_volume_cm3": 632.2
+    },
+    {
+      "part": "05_ALTERNATIVE_same_cover_UPRIGHT",
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "size_mm": [
+        278.0,
+        291.0,
+        112.3
+      ],
+      "triangles": 16598,
+      "solid_volume_cm3": 632.2
+    },
+    {
+      "part": "04_optional_magnet_fit_coupon",
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "size_mm": [
+        100.0,
+        45.0,
+        8.0
+      ],
+      "triangles": 2544,
+      "solid_volume_cm3": 28.96
+    }
+  ],
+  "main_solid_interferences": [],
+  "exact_optical_keepouts": [
+    {
+      "sensor": "camera",
+      "obstacles": 55,
+      "hits": [],
+      "other_sensor_included": true
+    },
+    {
+      "sensor": "lidar",
+      "obstacles": 55,
+      "hits": [],
+      "other_sensor_included": true
+    }
+  ],
+  "cover_lift_path": [
+    {
+      "lift_mm": 0,
+      "clear": true
+    },
+    {
+      "lift_mm": 1,
+      "clear": true
+    },
+    {
+      "lift_mm": 2,
+      "clear": true
+    },
+    {
+      "lift_mm": 3,
+      "clear": true
+    },
+    {
+      "lift_mm": 4,
+      "clear": true
+    },
+    {
+      "lift_mm": 6,
+      "clear": true
+    },
+    {
+      "lift_mm": 8,
+      "clear": true
+    },
+    {
+      "lift_mm": 12,
+      "clear": true
+    },
+    {
+      "lift_mm": 20,
+      "clear": true
+    },
+    {
+      "lift_mm": 35,
+      "clear": true
+    },
+    {
+      "lift_mm": 50,
+      "clear": true
+    },
+    {
+      "lift_mm": 75,
+      "clear": true
+    },
+    {
+      "lift_mm": 100,
+      "clear": true
+    },
+    {
+      "lift_mm": 125,
+      "clear": true
+    },
+    {
+      "lift_mm": 145,
+      "clear": true
+    }
+  ],
+  "lowest_flange_gap_mm": 4.0,
+  "flat_shelf_underside_gap_mm": 4.0,
+  "lidar_top_z": 45.1,
+  "shelf_top_z": 59.1,
+  "camera_bottom_z": 60.1,
+  "camera_top_z": 110.9,
+  "magnet_pairs": 10,
+  "installed_printed_parts": 3,
+  "notes": [
+    "User confirmed 0.6 mm nozzle; printer model, Z height, slicer, PLA grade and profile are unknown.",
+    "Three installed prints: full base, short PLA bridge with two side frames, and single magnetic shell.",
+    "4 mm gap is from conservative LiDAR top Z45.1 to PLA bridge underside Z49.1.",
+    "Camera and LiDAR front planes remain aligned at Y-157; native socket, door and sensor datum need measurement.",
+    "Ten magnetic pairs: eight around base and two at X+/-48/Y-105 on bridge. No positive latch.",
+    "Camera load is now carried by PLA. Metal compression stops limit clamp crushing but do not remove PLA creep/heat effects.",
+    "Main cover STL is front-opening-down, 291 mm high; optional upright STL needs less Z but substantially more supports.",
+    "No 36 mm blind tripod-head pocket in default base. Actual tripod fastening must finish at/below aluminium top, or base needs measured local relief.",
+    "Printable geometry is not proof of printer execution, field strength, fatigue life or outdoor PLA endurance."
+  ],
+  "magnetic_retention": "Magnet pull now loads PLA holder. Test peel/release, holder deflection, calibration recovery and retention. No positive latch or strength rating.",
+  "thermal": "PLA holder directly carries camera and cover-magnet loads. No validated hot-weather creep/fatigue or calibration-stability claim. LiDAR sleeves offer limited heat paths.",
+  "browser": "Viewer control tests separate from actual browser/GPU rendering.",
+  "wind_example": {
+    "estimated_uplift_N": 25.8,
+    "assumed_wind_m_s": 20,
+    "not_a_rating": true
+  },
+  "holder_fastener_access": [
+    {
+      "x_mm": -86,
+      "y_mm": -139,
+      "vertical_hex_key_envelope_clear": true
+    },
+    {
+      "x_mm": -86,
+      "y_mm": -24,
+      "vertical_hex_key_envelope_clear": true
+    },
+    {
+      "x_mm": 86,
+      "y_mm": -139,
+      "vertical_hex_key_envelope_clear": true
+    },
+    {
+      "x_mm": 86,
+      "y_mm": -24,
+      "vertical_hex_key_envelope_clear": true
+    }
+  ],
+  "camera_recess_hardware_clear": true
+}

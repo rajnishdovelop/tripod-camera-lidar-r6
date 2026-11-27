@@ -1,0 +1,72 @@
+[
+  {
+    "id": "01_full_PLA_base_304_8mm",
+    "qty": 1,
+    "installed": true,
+    "stl": "stl/01_full_PLA_base_304_8mm.stl",
+    "step": "step/01_full_PLA_base_304_8mm.step",
+    "note": "Full covering floor; print flat. Eight M5 base clamps, three proud LiDAR sleeves and four new combined M6 PLA-holder clamp limits. No 36 mm blind bridge. Underside drain grooves and 7.4 mm nut channels need calibrated short bridging.",
+    "size_mm": [
+      304.8,
+      304.8,
+      18.0
+    ],
+    "solid_volume_cm3": 645.81
+  },
+  {
+    "id": "02_PLA_camera_bridge",
+    "qty": 1,
+    "installed": true,
+    "stl": "stl/02_PLA_camera_bridge.stl",
+    "step": "step/02_PLA_camera_bridge.step",
+    "note": "Deck-down on the connected flat T-shaped top face. 8 mm side walls, 10 mm deck, short narrow camera island. Local removable supports required beneath four outboard foot pads and any unsupported transition identified by slicer. Camera head/nut pockets face upward. 4 x M6 combined metal limits L13.9 through base+feet. No printed threads.",
+    "size_mm": [
+      192.0,
+      145.0,
+      53.1
+    ],
+    "solid_volume_cm3": 139.78
+  },
+  {
+    "id": "03_single_cover_FRONT_DOWN",
+    "qty": 1,
+    "installed": true,
+    "stl": "stl/03_single_cover_FRONT_DOWN.stl",
+    "step": "step/03_single_cover_FRONT_DOWN.step",
+    "note": "Preferred orientation: front opening on bed, 291 mm print Z. Brim and local supports at magnet feet/bosses and step transitions required. 3.6 mm roof/walls suit 0.6 mm nozzle. Single operational shell; do not print the alternative too. If usable Z is insufficient, use the upright alternative with substantially more roof supports.",
+    "size_mm": [
+      278.0,
+      112.3,
+      291.0
+    ],
+    "solid_volume_cm3": 632.2
+  },
+  {
+    "id": "05_ALTERNATIVE_same_cover_UPRIGHT",
+    "qty": 1,
+    "installed": false,
+    "stl": "stl/05_ALTERNATIVE_same_cover_UPRIGHT.stl",
+    "step": "step/05_ALTERNATIVE_same_cover_UPRIGHT.step",
+    "note": "Alternative orientation of exactly the SAME installed shell; do NOT print in addition to part03. 112.3 mm print Z. Supports required beneath both roofs and magnetic feet; remove from open front/bottom and verify all pockets clear.",
+    "size_mm": [
+      278.0,
+      291.0,
+      112.3
+    ],
+    "solid_volume_cm3": 632.2
+  },
+  {
+    "id": "04_optional_magnet_fit_coupon",
+    "qty": 1,
+    "installed": false,
+    "stl": "stl/04_optional_magnet_fit_coupon.stl",
+    "step": "step/04_optional_magnet_fit_coupon.step",
+    "note": "Pocket fit coupon; nominal 20.2/20.4/20.6 mm pockets. Use actual coated hardware and 0.6 mm nozzle calibration before full prints.",
+    "size_mm": [
+      100.0,
+      45.0,
+      8.0
+    ],
+    "solid_volume_cm3": 28.96
+  }
+]
